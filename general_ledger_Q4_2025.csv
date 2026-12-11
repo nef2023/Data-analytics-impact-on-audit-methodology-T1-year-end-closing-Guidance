@@ -1,0 +1,304 @@
+Transaction_ID,Event_Date,Accounting_Date,System_Entry_Date,Account_Name,Description,Supporting_Docs,Amount,Currency
+TRX-2025-1216,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,Service Revenue - Maintenance Contract,Yes,255544.96,EGP
+TRX-2025-1140,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,241802.98,EGP
+TRX-2025-1256,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,247400.44,EGP
+TRX-2025-1108,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,Cash Sales - Retail Branch,Yes,122140.42,EGP
+TRX-2025-1182,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,Cash Sales - Retail Branch,Yes,242831.02,EGP
+TRX-2025-1270,2025-10-01,2025-10-01,2025-10-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,284026.41,EGP
+TRX-2025-1218,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,B2B Monthly Supply Invoice,Yes,280352.5,EGP
+TRX-2025-1019,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Credit Sales - Corporate Clients,Yes,279057.41,EGP
+TRX-2025-1269,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Credit Sales - Corporate Clients,Yes,294918.42,EGP
+TRX-2025-1206,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Service Revenue - Maintenance Contract,Yes,220029.28,EGP
+TRX-2025-1015,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Service Revenue - Maintenance Contract,Yes,263052.84,EGP
+TRX-2025-1071,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Service Revenue - Maintenance Contract,Yes,236845.17,EGP
+TRX-2025-1057,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Cash Sales - Retail Branch,Yes,279891.57,EGP
+TRX-2025-1211,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Credit Sales - Corporate Clients,Yes,368538.17,EGP
+TRX-2025-1212,2025-10-02,2025-10-02,2025-10-02,Sales Revenue,Credit Sales - Corporate Clients,Yes,286974.15,EGP
+TRX-2025-1186,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Cash Sales - Retail Branch,Yes,237393.12,EGP
+TRX-2025-1207,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Cash Sales - Retail Branch,Yes,303450.25,EGP
+TRX-2025-1241,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,B2B Monthly Supply Invoice,Yes,364472.31,EGP
+TRX-2025-1043,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Cash Sales - Retail Branch,Yes,210216.35,EGP
+TRX-2025-1280,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Service Revenue - Maintenance Contract,Yes,238270.02,EGP
+TRX-2025-1139,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Service Revenue - Maintenance Contract,Yes,188101.95,EGP
+TRX-2025-1012,2025-10-03,2025-10-03,2025-10-03,Sales Revenue,Cash Sales - Retail Branch,Yes,287655.32,EGP
+TRX-2025-1070,2025-10-04,2025-10-04,2025-10-04,Sales Revenue,B2B Monthly Supply Invoice,Yes,250882.94,EGP
+TRX-2025-1050,2025-10-04,2025-10-04,2025-10-04,Sales Revenue,Cash Sales - Retail Branch,Yes,336907.38,EGP
+TRX-2025-1154,2025-10-04,2025-10-04,2025-10-04,Sales Revenue,B2B Monthly Supply Invoice,Yes,258210.76,EGP
+TRX-2025-1074,2025-10-04,2025-10-04,2025-10-04,Sales Revenue,Cash Sales - Retail Branch,Yes,255259.12,EGP
+TRX-2025-1141,2025-10-05,2025-10-05,2025-10-05,Sales Revenue,Cash Sales - Retail Branch,Yes,249634.06,EGP
+TRX-2025-1118,2025-10-05,2025-10-05,2025-10-05,Sales Revenue,Credit Sales - Corporate Clients,Yes,187313.51,EGP
+TRX-2025-1072,2025-10-06,2025-10-06,2025-10-06,Sales Revenue,B2B Monthly Supply Invoice,Yes,295270.77,EGP
+TRX-2025-1171,2025-10-06,2025-10-06,2025-10-06,Sales Revenue,Credit Sales - Corporate Clients,Yes,295827.31,EGP
+TRX-2025-1121,2025-10-07,2025-10-07,2025-10-07,Sales Revenue,Service Revenue - Maintenance Contract,Yes,260113.58,EGP
+TRX-2025-1045,2025-10-07,2025-10-07,2025-10-07,Sales Revenue,Credit Sales - Corporate Clients,Yes,152636.62,EGP
+TRX-2025-1265,2025-10-07,2025-10-07,2025-10-07,Sales Revenue,Cash Sales - Retail Branch,Yes,177435.87,EGP
+TRX-2025-1109,2025-10-08,2025-10-08,2025-10-08,Sales Revenue,Cash Sales - Retail Branch,Yes,259929.2,EGP
+TRX-2025-1063,2025-10-08,2025-10-08,2025-10-08,Sales Revenue,Cash Sales - Retail Branch,Yes,236243.26,EGP
+TRX-2025-1114,2025-10-08,2025-10-08,2025-10-08,Sales Revenue,B2B Monthly Supply Invoice,Yes,282465.1,EGP
+TRX-2025-1276,2025-10-09,2025-10-09,2025-10-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,246815.23,EGP
+TRX-2025-1190,2025-10-09,2025-10-09,2025-10-09,Sales Revenue,Service Revenue - Maintenance Contract,Yes,263901.55,EGP
+TRX-2025-1054,2025-10-09,2025-10-09,2025-10-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,282358.07,EGP
+TRX-2025-1145,2025-10-09,2025-10-09,2025-10-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,309425.29,EGP
+TRX-2025-1106,2025-10-09,2025-10-09,2025-10-09,Sales Revenue,Cash Sales - Retail Branch,Yes,295956.1,EGP
+TRX-2025-1235,2025-10-11,2025-10-11,2025-10-11,Sales Revenue,Cash Sales - Retail Branch,Yes,166179.16,EGP
+TRX-2025-1257,2025-10-11,2025-10-11,2025-10-11,Sales Revenue,Credit Sales - Corporate Clients,Yes,164312.62,EGP
+TRX-2025-1112,2025-10-11,2025-10-11,2025-10-11,Sales Revenue,B2B Monthly Supply Invoice,Yes,252580.35,EGP
+TRX-2025-1124,2025-10-12,2025-10-12,2025-10-12,Sales Revenue,Cash Sales - Retail Branch,Yes,292959.03,EGP
+TRX-2025-1272,2025-10-12,2025-10-12,2025-10-12,Sales Revenue,Credit Sales - Corporate Clients,Yes,308421.54,EGP
+TRX-2025-1204,2025-10-12,2025-10-12,2025-10-12,Sales Revenue,Cash Sales - Retail Branch,Yes,130656.73,EGP
+TRX-2025-1160,2025-10-13,2025-10-13,2025-10-13,Sales Revenue,Service Revenue - Maintenance Contract,Yes,189109.25,EGP
+TRX-2025-1143,2025-10-14,2025-10-14,2025-10-14,Sales Revenue,Credit Sales - Corporate Clients,Yes,294244.15,EGP
+TRX-2025-1053,2025-10-14,2025-10-14,2025-10-14,Sales Revenue,Credit Sales - Corporate Clients,Yes,217301.62,EGP
+TRX-2025-1083,2025-10-14,2025-10-14,2025-10-14,Sales Revenue,Cash Sales - Retail Branch,Yes,303125.71,EGP
+TRX-2025-1085,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,Credit Sales - Corporate Clients,Yes,223193.27,EGP
+TRX-2025-1156,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,Service Revenue - Maintenance Contract,Yes,287085.43,EGP
+TRX-2025-1035,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,Service Revenue - Maintenance Contract,Yes,403107.76,EGP
+TRX-2025-1101,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,B2B Monthly Supply Invoice,Yes,160228.01,EGP
+TRX-2025-1147,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,B2B Monthly Supply Invoice,Yes,194054.43,EGP
+TRX-2025-1002,2025-10-15,2025-10-15,2025-10-15,Sales Revenue,Cash Sales - Retail Branch,Yes,257005.1,EGP
+TRX-2025-1236,2025-10-16,2025-10-16,2025-10-16,Sales Revenue,B2B Monthly Supply Invoice,Yes,206085.85,EGP
+TRX-2025-1266,2025-10-16,2025-10-16,2025-10-16,Sales Revenue,Cash Sales - Retail Branch,Yes,237556.51,EGP
+TRX-2025-1229,2025-10-17,2025-10-17,2025-10-17,Sales Revenue,B2B Monthly Supply Invoice,Yes,271098.77,EGP
+TRX-2025-1293,2025-10-18,2025-10-18,2025-10-18,Sales Revenue,Cash Sales - Retail Branch,Yes,214217.83,EGP
+TRX-2025-1077,2025-10-18,2025-10-18,2025-10-18,Sales Revenue,Cash Sales - Retail Branch,Yes,259085.69,EGP
+TRX-2025-1049,2025-10-18,2025-10-18,2025-10-18,Sales Revenue,Credit Sales - Corporate Clients,Yes,276842.42,EGP
+TRX-2025-1217,2025-10-19,2025-10-19,2025-10-19,Sales Revenue,Credit Sales - Corporate Clients,Yes,160372.39,EGP
+TRX-2025-1248,2025-10-19,2025-10-19,2025-10-19,Sales Revenue,Cash Sales - Retail Branch,Yes,213767.71,EGP
+TRX-2025-1245,2025-10-19,2025-10-19,2025-10-19,Sales Revenue,B2B Monthly Supply Invoice,Yes,283416.18,EGP
+TRX-2025-1277,2025-10-19,2025-10-19,2025-10-19,Sales Revenue,Credit Sales - Corporate Clients,Yes,295016.66,EGP
+TRX-2025-1249,2025-10-20,2025-10-20,2025-10-20,Sales Revenue,Cash Sales - Retail Branch,Yes,157074.35,EGP
+TRX-2025-1281,2025-10-20,2025-10-20,2025-10-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,312098.82,EGP
+TRX-2025-1242,2025-10-20,2025-10-20,2025-10-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,233249.55,EGP
+TRX-2025-1046,2025-10-21,2025-10-21,2025-10-21,Sales Revenue,B2B Monthly Supply Invoice,Yes,193205.4,EGP
+TRX-2025-1022,2025-10-21,2025-10-21,2025-10-21,Sales Revenue,Credit Sales - Corporate Clients,Yes,339078.67,EGP
+TRX-2025-1005,2025-10-21,2025-10-21,2025-10-21,Sales Revenue,Cash Sales - Retail Branch,Yes,224803.96,EGP
+TRX-2025-1013,2025-10-22,2025-10-22,2025-10-22,Sales Revenue,Credit Sales - Corporate Clients,Yes,271463.93,EGP
+TRX-2025-1026,2025-10-22,2025-10-22,2025-10-22,Sales Revenue,Credit Sales - Corporate Clients,Yes,194887.43,EGP
+TRX-2025-1262,2025-10-23,2025-10-23,2025-10-23,Sales Revenue,Credit Sales - Corporate Clients,Yes,301121.54,EGP
+TRX-2025-1155,2025-10-23,2025-10-23,2025-10-23,Sales Revenue,B2B Monthly Supply Invoice,Yes,206960.1,EGP
+TRX-2025-1128,2025-10-23,2025-10-23,2025-10-23,Sales Revenue,Credit Sales - Corporate Clients,Yes,242662.95,EGP
+TRX-2025-1195,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,Cash Sales - Retail Branch,Yes,158162.15,EGP
+TRX-2025-1282,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,Cash Sales - Retail Branch,Yes,245577.13,EGP
+TRX-2025-1285,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,Service Revenue - Maintenance Contract,Yes,172716.2,EGP
+TRX-2025-1231,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,Service Revenue - Maintenance Contract,Yes,230859.28,EGP
+TRX-2025-1011,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,Credit Sales - Corporate Clients,Yes,112348.23,EGP
+TRX-2025-1095,2025-10-24,2025-10-24,2025-10-24,Sales Revenue,B2B Monthly Supply Invoice,Yes,226492.56,EGP
+TRX-2025-1292,2025-10-25,2025-10-25,2025-10-25,Sales Revenue,Credit Sales - Corporate Clients,Yes,143867.35,EGP
+TRX-2025-1096,2025-10-26,2025-10-26,2025-10-26,Sales Revenue,Credit Sales - Corporate Clients,Yes,219604.48,EGP
+TRX-2025-1189,2025-10-27,2025-10-27,2025-10-27,Sales Revenue,Credit Sales - Corporate Clients,Yes,262905.86,EGP
+TRX-2025-1183,2025-10-27,2025-10-27,2025-10-27,Sales Revenue,Credit Sales - Corporate Clients,Yes,277526.26,EGP
+TRX-2025-1144,2025-10-27,2025-10-27,2025-10-27,Sales Revenue,Cash Sales - Retail Branch,Yes,241353.24,EGP
+TRX-2025-1173,2025-10-28,2025-10-28,2025-10-28,Sales Revenue,Cash Sales - Retail Branch,Yes,230096.0,EGP
+TRX-2025-1172,2025-10-28,2025-10-28,2025-10-28,Sales Revenue,Service Revenue - Maintenance Contract,Yes,177040.35,EGP
+TRX-2025-1120,2025-10-28,2025-10-28,2025-10-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,353775.55,EGP
+TRX-2025-1165,2025-10-28,2025-10-28,2025-10-28,Sales Revenue,Service Revenue - Maintenance Contract,Yes,185235.94,EGP
+TRX-2025-1158,2025-10-29,2025-10-29,2025-10-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,258527.01,EGP
+TRX-2025-1100,2025-10-29,2025-10-29,2025-10-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,305473.16,EGP
+TRX-2025-1176,2025-10-30,2025-10-30,2025-10-30,Sales Revenue,B2B Monthly Supply Invoice,Yes,207503.31,EGP
+TRX-2025-1017,2025-10-30,2025-10-30,2025-10-30,Sales Revenue,Credit Sales - Corporate Clients,Yes,210179.9,EGP
+TRX-2025-1263,2025-10-31,2025-10-31,2025-10-31,Sales Revenue,B2B Monthly Supply Invoice,Yes,153042.32,EGP
+TRX-2025-1222,2025-11-01,2025-11-01,2025-11-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,278981.56,EGP
+TRX-2025-1161,2025-11-01,2025-11-01,2025-11-01,Sales Revenue,Service Revenue - Maintenance Contract,Yes,326372.02,EGP
+TRX-2025-1198,2025-11-01,2025-11-01,2025-11-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,205103.2,EGP
+TRX-2025-1224,2025-11-01,2025-11-01,2025-11-01,Sales Revenue,Service Revenue - Maintenance Contract,Yes,336377.2,EGP
+TRX-2025-1275,2025-11-01,2025-11-01,2025-11-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,166039.65,EGP
+TRX-2025-1023,2025-11-02,2025-11-02,2025-11-02,Sales Revenue,Cash Sales - Retail Branch,Yes,301315.67,EGP
+TRX-2025-1126,2025-11-02,2025-11-02,2025-11-02,Sales Revenue,Cash Sales - Retail Branch,Yes,278817.4,EGP
+TRX-2025-1284,2025-11-02,2025-11-02,2025-11-02,Sales Revenue,B2B Monthly Supply Invoice,Yes,298758.46,EGP
+TRX-2025-1117,2025-11-02,2025-11-02,2025-11-02,Sales Revenue,Service Revenue - Maintenance Contract,Yes,263763.42,EGP
+TRX-2025-1252,2025-11-02,2025-11-02,2025-11-02,Sales Revenue,B2B Monthly Supply Invoice,Yes,263338.62,EGP
+TRX-2025-1125,2025-11-03,2025-11-03,2025-11-03,Sales Revenue,B2B Monthly Supply Invoice,Yes,389628.01,EGP
+TRX-2025-1080,2025-11-03,2025-11-03,2025-11-03,Sales Revenue,Cash Sales - Retail Branch,Yes,227979.49,EGP
+TRX-2025-1065,2025-11-04,2025-11-04,2025-11-04,Sales Revenue,Credit Sales - Corporate Clients,Yes,212797.28,EGP
+TRX-2025-1115,2025-11-04,2025-11-04,2025-11-04,Sales Revenue,B2B Monthly Supply Invoice,Yes,261927.36,EGP
+TRX-2025-1116,2025-11-04,2025-11-04,2025-11-04,Sales Revenue,Cash Sales - Retail Branch,Yes,274316.42,EGP
+TRX-2025-1135,2025-11-04,2025-11-04,2025-11-04,Sales Revenue,Cash Sales - Retail Branch,Yes,319856.91,EGP
+TRX-2025-1159,2025-11-05,2025-11-05,2025-11-05,Sales Revenue,Cash Sales - Retail Branch,Yes,391345.98,EGP
+TRX-2025-1068,2025-11-05,2025-11-05,2025-11-05,Sales Revenue,Cash Sales - Retail Branch,Yes,203605.03,EGP
+TRX-2025-1288,2025-11-05,2025-11-05,2025-11-05,Sales Revenue,Service Revenue - Maintenance Contract,Yes,320285.98,EGP
+TRX-2025-1244,2025-11-05,2025-11-05,2025-11-05,Sales Revenue,B2B Monthly Supply Invoice,Yes,259847.02,EGP
+TRX-2025-1192,2025-11-06,2025-11-06,2025-11-06,Sales Revenue,Cash Sales - Retail Branch,Yes,194610.08,EGP
+TRX-2025-1131,2025-11-06,2025-11-06,2025-11-06,Sales Revenue,Service Revenue - Maintenance Contract,Yes,296873.56,EGP
+TRX-2025-1274,2025-11-06,2025-11-06,2025-11-06,Sales Revenue,Cash Sales - Retail Branch,Yes,284811.79,EGP
+TRX-2025-1018,2025-11-07,2025-11-07,2025-11-07,Sales Revenue,B2B Monthly Supply Invoice,Yes,220708.08,EGP
+TRX-2025-1230,2025-11-07,2025-11-07,2025-11-07,Sales Revenue,Cash Sales - Retail Branch,Yes,119665.32,EGP
+TRX-2025-1289,2025-11-07,2025-11-07,2025-11-07,Sales Revenue,B2B Monthly Supply Invoice,Yes,235643.5,EGP
+TRX-2025-1205,2025-11-08,2025-11-08,2025-11-08,Sales Revenue,B2B Monthly Supply Invoice,Yes,153559.18,EGP
+TRX-2025-1254,2025-11-08,2025-11-08,2025-11-08,Sales Revenue,Service Revenue - Maintenance Contract,Yes,231583.13,EGP
+TRX-2025-1048,2025-11-08,2025-11-08,2025-11-08,Sales Revenue,Credit Sales - Corporate Clients,Yes,254916.67,EGP
+TRX-2025-1253,2025-11-09,2025-11-09,2025-11-09,Sales Revenue,B2B Monthly Supply Invoice,Yes,259891.5,EGP
+TRX-2025-1090,2025-11-09,2025-11-09,2025-11-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,272111.9,EGP
+TRX-2025-1119,2025-11-10,2025-11-10,2025-11-10,Sales Revenue,Cash Sales - Retail Branch,Yes,176220.52,EGP
+TRX-2025-1099,2025-11-10,2025-11-10,2025-11-10,Sales Revenue,Cash Sales - Retail Branch,Yes,326224.68,EGP
+TRX-2025-1031,2025-11-11,2025-11-11,2025-11-11,Sales Revenue,B2B Monthly Supply Invoice,Yes,166164.02,EGP
+TRX-2025-1149,2025-11-11,2025-11-11,2025-11-11,Sales Revenue,Service Revenue - Maintenance Contract,Yes,206048.92,EGP
+TRX-2025-1167,2025-11-11,2025-11-11,2025-11-11,Sales Revenue,B2B Monthly Supply Invoice,Yes,265941.32,EGP
+TRX-2025-1264,2025-11-11,2025-11-11,2025-11-11,Sales Revenue,Cash Sales - Retail Branch,Yes,312927.44,EGP
+TRX-2025-1157,2025-11-12,2025-11-12,2025-11-12,Sales Revenue,B2B Monthly Supply Invoice,Yes,243683.58,EGP
+TRX-2025-1132,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,Cash Sales - Retail Branch,Yes,122359.44,EGP
+TRX-2025-1062,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,Service Revenue - Maintenance Contract,Yes,302118.93,EGP
+TRX-2025-1220,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,Service Revenue - Maintenance Contract,Yes,289467.54,EGP
+TRX-2025-1079,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,B2B Monthly Supply Invoice,Yes,201885.63,EGP
+TRX-2025-1194,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,Credit Sales - Corporate Clients,Yes,198445.44,EGP
+TRX-2025-1174,2025-11-13,2025-11-13,2025-11-13,Sales Revenue,Credit Sales - Corporate Clients,Yes,246172.56,EGP
+TRX-2025-1168,2025-11-14,2025-11-14,2025-11-14,Sales Revenue,Service Revenue - Maintenance Contract,Yes,235984.83,EGP
+TRX-2025-1102,2025-11-14,2025-11-14,2025-11-14,Sales Revenue,B2B Monthly Supply Invoice,Yes,265453.04,EGP
+TRX-2025-1137,2025-11-16,2025-11-16,2025-11-16,Sales Revenue,Service Revenue - Maintenance Contract,Yes,167347.92,EGP
+TRX-2025-1038,2025-11-16,2025-11-16,2025-11-16,Sales Revenue,Service Revenue - Maintenance Contract,Yes,227589.69,EGP
+TRX-2025-1064,2025-11-16,2025-11-16,2025-11-16,Sales Revenue,Credit Sales - Corporate Clients,Yes,321557.88,EGP
+TRX-2025-1127,2025-11-17,2025-11-17,2025-11-17,Sales Revenue,B2B Monthly Supply Invoice,Yes,217655.22,EGP
+TRX-2025-1278,2025-11-17,2025-11-17,2025-11-17,Sales Revenue,Cash Sales - Retail Branch,Yes,257361.62,EGP
+TRX-2025-1271,2025-11-17,2025-11-17,2025-11-17,Sales Revenue,Service Revenue - Maintenance Contract,Yes,320744.77,EGP
+TRX-2025-1084,2025-11-17,2025-11-17,2025-11-17,Sales Revenue,Service Revenue - Maintenance Contract,Yes,254513.02,EGP
+TRX-2025-1028,2025-11-18,2025-11-18,2025-11-18,Sales Revenue,Credit Sales - Corporate Clients,Yes,99247.48,EGP
+TRX-2025-1069,2025-11-19,2025-11-19,2025-11-19,Sales Revenue,Service Revenue - Maintenance Contract,Yes,163086.14,EGP
+TRX-2025-1261,2025-11-19,2025-11-19,2025-11-19,Sales Revenue,Credit Sales - Corporate Clients,Yes,190172.05,EGP
+TRX-2025-1193,2025-11-20,2025-11-20,2025-11-20,Sales Revenue,Cash Sales - Retail Branch,Yes,213852.17,EGP
+TRX-2025-1151,2025-11-20,2025-11-20,2025-11-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,250038.45,EGP
+TRX-2025-1040,2025-11-20,2025-11-20,2025-11-20,Sales Revenue,Credit Sales - Corporate Clients,Yes,291813.81,EGP
+TRX-2025-1044,2025-11-20,2025-11-20,2025-11-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,383861.64,EGP
+TRX-2025-1200,2025-11-21,2025-11-21,2025-11-21,Sales Revenue,Cash Sales - Retail Branch,Yes,153579.11,EGP
+TRX-2025-1001,2025-11-21,2025-11-21,2025-11-21,Sales Revenue,Cash Sales - Retail Branch,Yes,251523.0,EGP
+TRX-2025-1251,2025-11-21,2025-11-21,2025-11-21,Sales Revenue,B2B Monthly Supply Invoice,Yes,230630.49,EGP
+TRX-2025-1153,2025-11-21,2025-11-21,2025-11-21,Sales Revenue,Credit Sales - Corporate Clients,Yes,212733.86,EGP
+TRX-2025-1203,2025-11-21,2025-11-21,2025-11-21,Sales Revenue,Credit Sales - Corporate Clients,Yes,318568.21,EGP
+TRX-2025-1219,2025-11-22,2025-11-22,2025-11-22,Sales Revenue,Credit Sales - Corporate Clients,Yes,360306.57,EGP
+TRX-2025-1094,2025-11-22,2025-11-22,2025-11-22,Sales Revenue,B2B Monthly Supply Invoice,Yes,225544.93,EGP
+TRX-2025-1014,2025-11-22,2025-11-22,2025-11-22,Sales Revenue,Cash Sales - Retail Branch,Yes,245330.01,EGP
+TRX-2025-1056,2025-11-22,2025-11-22,2025-11-22,Sales Revenue,Credit Sales - Corporate Clients,Yes,232451.86,EGP
+TRX-2025-1075,2025-11-23,2025-11-23,2025-11-23,Sales Revenue,Cash Sales - Retail Branch,Yes,201335.12,EGP
+TRX-2025-1073,2025-11-23,2025-11-23,2025-11-23,Sales Revenue,Cash Sales - Retail Branch,Yes,299082.6,EGP
+TRX-2025-1214,2025-11-23,2025-11-23,2025-11-23,Sales Revenue,Service Revenue - Maintenance Contract,Yes,227002.13,EGP
+TRX-2025-1283,2025-11-23,2025-11-23,2025-11-23,Sales Revenue,Cash Sales - Retail Branch,Yes,224400.24,EGP
+TRX-2025-1226,2025-11-24,2025-11-24,2025-11-24,Sales Revenue,Cash Sales - Retail Branch,Yes,278066.3,EGP
+TRX-2025-1041,2025-11-24,2025-11-24,2025-11-24,Sales Revenue,B2B Monthly Supply Invoice,Yes,310848.1,EGP
+TRX-2025-1228,2025-11-25,2025-11-25,2025-11-25,Sales Revenue,Service Revenue - Maintenance Contract,Yes,294362.63,EGP
+TRX-2025-1208,2025-11-25,2025-11-25,2025-11-25,Sales Revenue,B2B Monthly Supply Invoice,Yes,248297.3,EGP
+TRX-2025-1170,2025-11-26,2025-11-26,2025-11-26,Sales Revenue,B2B Monthly Supply Invoice,Yes,279027.06,EGP
+TRX-2025-1259,2025-11-26,2025-11-26,2025-11-26,Sales Revenue,Cash Sales - Retail Branch,Yes,277485.57,EGP
+TRX-2025-1202,2025-11-27,2025-11-27,2025-11-27,Sales Revenue,B2B Monthly Supply Invoice,Yes,172283.66,EGP
+TRX-2025-1025,2025-11-27,2025-11-27,2025-11-27,Sales Revenue,B2B Monthly Supply Invoice,Yes,218949.36,EGP
+TRX-2025-1197,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,181717.43,EGP
+TRX-2025-1163,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,Service Revenue - Maintenance Contract,Yes,135689.28,EGP
+TRX-2025-1238,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,B2B Monthly Supply Invoice,Yes,201392.22,EGP
+TRX-2025-1243,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,Cash Sales - Retail Branch,Yes,255242.64,EGP
+TRX-2025-1030,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,233130.6,EGP
+TRX-2025-1210,2025-11-28,2025-11-28,2025-11-28,Sales Revenue,Service Revenue - Maintenance Contract,Yes,324032.43,EGP
+TRX-2025-1021,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,362382.63,EGP
+TRX-2025-1033,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,Credit Sales - Corporate Clients,Yes,187347.2,EGP
+TRX-2025-1052,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,256255.12,EGP
+TRX-2025-1098,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,Cash Sales - Retail Branch,Yes,303545.66,EGP
+TRX-2025-1060,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,Credit Sales - Corporate Clients,Yes,269842.81,EGP
+TRX-2025-1268,2025-11-29,2025-11-29,2025-11-29,Sales Revenue,Credit Sales - Corporate Clients,Yes,256578.31,EGP
+TRX-2025-1004,2025-11-30,2025-11-30,2025-11-30,Sales Revenue,Cash Sales - Retail Branch,Yes,236882.86,EGP
+TRX-2025-1184,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Cash Sales - Retail Branch,Yes,192070.77,EGP
+TRX-2025-1037,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Cash Sales - Retail Branch,Yes,241829.67,EGP
+TRX-2025-1191,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Cash Sales - Retail Branch,Yes,340551.85,EGP
+TRX-2025-1181,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Service Revenue - Maintenance Contract,Yes,255431.02,EGP
+TRX-2025-1129,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,308904.81,EGP
+TRX-2025-1039,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,216891.72,EGP
+TRX-2025-1177,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,245092.84,EGP
+TRX-2025-1169,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,241756.71,EGP
+TRX-2025-1201,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,291599.34,EGP
+TRX-2025-1089,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,333037.42,EGP
+TRX-2025-1036,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,B2B Monthly Supply Invoice,Yes,161394.69,EGP
+TRX-2025-1082,2025-12-01,2025-12-01,2025-12-01,Sales Revenue,Credit Sales - Corporate Clients,Yes,318602.99,EGP
+TRX-2025-1152,2025-12-02,2025-12-02,2025-12-02,Sales Revenue,B2B Monthly Supply Invoice,Yes,258704.08,EGP
+TRX-2025-1076,2025-12-02,2025-12-02,2025-12-02,Sales Revenue,Cash Sales - Retail Branch,Yes,265781.77,EGP
+TRX-2025-1111,2025-12-02,2025-12-02,2025-12-02,Sales Revenue,Cash Sales - Retail Branch,Yes,238843.46,EGP
+TRX-2025-1042,2025-12-03,2025-12-03,2025-12-03,Sales Revenue,Credit Sales - Corporate Clients,Yes,292440.1,EGP
+TRX-2025-1020,2025-12-03,2025-12-03,2025-12-03,Sales Revenue,Cash Sales - Retail Branch,Yes,261412.69,EGP
+TRX-2025-1136,2025-12-04,2025-12-04,2025-12-04,Sales Revenue,Credit Sales - Corporate Clients,Yes,204983.92,EGP
+TRX-2025-1103,2025-12-04,2025-12-04,2025-12-04,Sales Revenue,Cash Sales - Retail Branch,Yes,191788.8,EGP
+TRX-2025-1295,2025-12-05,2025-12-05,2025-12-05,Sales Revenue,Cash Sales - Retail Branch,Yes,297727.08,EGP
+TRX-2025-1166,2025-12-05,2025-12-05,2025-12-05,Sales Revenue,Credit Sales - Corporate Clients,Yes,261203.6,EGP
+TRX-2025-1247,2025-12-06,2025-12-06,2025-12-06,Sales Revenue,Credit Sales - Corporate Clients,Yes,249706.49,EGP
+TRX-2025-1225,2025-12-07,2025-12-07,2025-12-07,Sales Revenue,Cash Sales - Retail Branch,Yes,194793.32,EGP
+TRX-2025-1273,2025-12-08,2025-12-08,2025-12-08,Sales Revenue,Service Revenue - Maintenance Contract,Yes,225044.06,EGP
+TRX-2025-1232,2025-12-08,2025-12-08,2025-12-08,Sales Revenue,Cash Sales - Retail Branch,Yes,260920.71,EGP
+TRX-2025-1239,2025-12-09,2025-12-09,2025-12-09,Sales Revenue,B2B Monthly Supply Invoice,Yes,281568.18,EGP
+TRX-2025-1187,2025-12-09,2025-12-09,2025-12-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,294762.51,EGP
+TRX-2025-1233,2025-12-09,2025-12-09,2025-12-09,Sales Revenue,Credit Sales - Corporate Clients,Yes,171109.93,EGP
+TRX-2025-1223,2025-12-09,2025-12-09,2025-12-09,Sales Revenue,B2B Monthly Supply Invoice,Yes,339129.34,EGP
+TRX-2025-1061,2025-12-10,2025-12-10,2025-12-10,Sales Revenue,Credit Sales - Corporate Clients,Yes,235138.82,EGP
+TRX-2025-1105,2025-12-10,2025-12-10,2025-12-10,Sales Revenue,Service Revenue - Maintenance Contract,Yes,259382.68,EGP
+TRX-2025-1250,2025-12-10,2025-12-10,2025-12-10,Sales Revenue,Cash Sales - Retail Branch,Yes,304291.72,EGP
+TRX-2025-1162,2025-12-10,2025-12-10,2025-12-10,Sales Revenue,Service Revenue - Maintenance Contract,Yes,103735.68,EGP
+TRX-2025-1086,2025-12-11,2025-12-11,2025-12-11,Sales Revenue,Cash Sales - Retail Branch,Yes,272210.13,EGP
+TRX-2025-1287,2025-12-11,2025-12-11,2025-12-11,Sales Revenue,Credit Sales - Corporate Clients,Yes,192663.33,EGP
+TRX-2025-1003,2025-12-11,2025-12-11,2025-12-11,Sales Revenue,Service Revenue - Maintenance Contract,Yes,230121.74,EGP
+TRX-2025-1188,2025-12-11,2025-12-11,2025-12-11,Sales Revenue,Credit Sales - Corporate Clients,Yes,198277.24,EGP
+TRX-2025-1123,2025-12-11,2025-12-11,2025-12-11,Sales Revenue,Service Revenue - Maintenance Contract,Yes,245037.48,EGP
+TRX-2025-1237,2025-12-12,2025-12-12,2025-12-12,Sales Revenue,Service Revenue - Maintenance Contract,Yes,323772.16,EGP
+TRX-2025-1047,2025-12-12,2025-12-12,2025-12-12,Sales Revenue,Credit Sales - Corporate Clients,Yes,259335.11,EGP
+TRX-2025-1122,2025-12-12,2025-12-12,2025-12-12,Sales Revenue,B2B Monthly Supply Invoice,Yes,255505.25,EGP
+TRX-2025-1081,2025-12-13,2025-12-13,2025-12-13,Sales Revenue,Service Revenue - Maintenance Contract,Yes,278015.8,EGP
+TRX-2025-1227,2025-12-14,2025-12-14,2025-12-14,Sales Revenue,Cash Sales - Retail Branch,Yes,241304.42,EGP
+TRX-2025-1009,2025-12-14,2025-12-14,2025-12-14,Sales Revenue,B2B Monthly Supply Invoice,Yes,204427.89,EGP
+TRX-2025-1286,2025-12-14,2025-12-14,2025-12-14,Sales Revenue,Service Revenue - Maintenance Contract,Yes,277556.83,EGP
+TRX-2025-1178,2025-12-14,2025-12-14,2025-12-14,Sales Revenue,Credit Sales - Corporate Clients,Yes,251649.1,EGP
+TRX-2025-1008,2025-12-14,2025-12-14,2025-12-14,Sales Revenue,Credit Sales - Corporate Clients,Yes,227260.18,EGP
+TRX-2025-1024,2025-12-15,2025-12-15,2025-12-15,Sales Revenue,B2B Monthly Supply Invoice,Yes,208104.58,EGP
+TRX-2025-1150,2025-12-16,2025-12-16,2025-12-16,Sales Revenue,B2B Monthly Supply Invoice,Yes,240950.54,EGP
+TRX-2025-1185,2025-12-16,2025-12-16,2025-12-16,Sales Revenue,Credit Sales - Corporate Clients,Yes,230712.52,EGP
+TRX-2025-1066,2025-12-17,2025-12-17,2025-12-17,Sales Revenue,Service Revenue - Maintenance Contract,Yes,127331.86,EGP
+TRX-2025-1087,2025-12-17,2025-12-17,2025-12-17,Sales Revenue,Cash Sales - Retail Branch,Yes,189973.53,EGP
+TRX-2025-1138,2025-12-17,2025-12-17,2025-12-17,Sales Revenue,Service Revenue - Maintenance Contract,Yes,235659.57,EGP
+TRX-2025-1146,2025-12-18,2025-12-18,2025-12-18,Sales Revenue,Cash Sales - Retail Branch,Yes,148530.21,EGP
+TRX-2025-1196,2025-12-18,2025-12-18,2025-12-18,Sales Revenue,Cash Sales - Retail Branch,Yes,347057.78,EGP
+TRX-2025-1034,2025-12-19,2025-12-19,2025-12-19,Sales Revenue,Credit Sales - Corporate Clients,Yes,264725.85,EGP
+TRX-2025-1279,2025-12-19,2025-12-19,2025-12-19,Sales Revenue,B2B Monthly Supply Invoice,Yes,274565.19,EGP
+TRX-2025-1092,2025-12-19,2025-12-19,2025-12-19,Sales Revenue,B2B Monthly Supply Invoice,Yes,295602.63,EGP
+TRX-2025-1240,2025-12-19,2025-12-19,2025-12-19,Sales Revenue,B2B Monthly Supply Invoice,Yes,153553.45,EGP
+TRX-2025-1067,2025-12-20,2025-12-20,2025-12-20,Sales Revenue,Service Revenue - Maintenance Contract,Yes,307837.62,EGP
+TRX-2025-1209,2025-12-20,2025-12-20,2025-12-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,231535.67,EGP
+TRX-2025-1113,2025-12-20,2025-12-20,2025-12-20,Sales Revenue,B2B Monthly Supply Invoice,Yes,348019.0,EGP
+TRX-2025-1093,2025-12-21,2025-12-21,2025-12-21,Sales Revenue,B2B Monthly Supply Invoice,Yes,320783.62,EGP
+TRX-2025-1255,2025-12-21,2025-12-21,2025-12-21,Sales Revenue,Credit Sales - Corporate Clients,Yes,358626.5,EGP
+TRX-2025-1294,2025-12-21,2025-12-21,2025-12-21,Sales Revenue,Service Revenue - Maintenance Contract,Yes,307395.03,EGP
+TRX-2025-1006,2025-12-22,2025-12-22,2025-12-22,Sales Revenue,B2B Monthly Supply Invoice,Yes,215570.39,EGP
+TRX-2025-1058,2025-12-23,2025-12-23,2025-12-23,Sales Revenue,Credit Sales - Corporate Clients,Yes,306920.65,EGP
+TRX-2025-1175,2025-12-23,2025-12-23,2025-12-23,Sales Revenue,Cash Sales - Retail Branch,Yes,276692.38,EGP
+TRX-2025-1290,2025-12-23,2025-12-23,2025-12-23,Sales Revenue,Cash Sales - Retail Branch,Yes,257424.16,EGP
+TRX-2025-1091,2025-12-24,2025-12-24,2025-12-24,Sales Revenue,Service Revenue - Maintenance Contract,Yes,230886.03,EGP
+TRX-2025-1164,2025-12-25,2025-12-25,2025-12-25,Sales Revenue,Service Revenue - Maintenance Contract,Yes,181764.8,EGP
+TRX-2025-1133,2025-12-25,2025-12-25,2025-12-25,Sales Revenue,Service Revenue - Maintenance Contract,Yes,237356.62,EGP
+TRX-2025-1234,2025-12-25,2025-12-25,2025-12-25,Sales Revenue,Cash Sales - Retail Branch,Yes,281956.21,EGP
+TRX-2025-1215,2025-12-26,2025-12-26,2025-12-26,Sales Revenue,Credit Sales - Corporate Clients,Yes,179135.39,EGP
+TRX-2025-1088,2025-12-26,2025-12-26,2025-12-26,Sales Revenue,B2B Monthly Supply Invoice,Yes,205064.92,EGP
+TRX-2025-1007,2025-12-26,2025-12-26,2025-12-26,Sales Revenue,Credit Sales - Corporate Clients,Yes,228994.94,EGP
+TRX-2025-1107,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,Cash Sales - Retail Branch,Yes,201003.62,EGP
+TRX-2025-1130,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,Credit Sales - Corporate Clients,Yes,217945.97,EGP
+TRX-2025-1016,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,B2B Monthly Supply Invoice,Yes,265046.76,EGP
+TRX-2025-1110,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,Cash Sales - Retail Branch,Yes,395396.44,EGP
+TRX-2025-1199,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,Credit Sales - Corporate Clients,Yes,322367.16,EGP
+TRX-2025-1010,2025-12-27,2025-12-27,2025-12-27,Sales Revenue,Service Revenue - Maintenance Contract,Yes,220015.69,EGP
+TRX-2025-1104,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Service Revenue - Maintenance Contract,Yes,221789.71,EGP
+TRX-2025-1260,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,B2B Monthly Supply Invoice,Yes,279292.73,EGP
+TRX-2025-1027,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,265386.65,EGP
+TRX-2025-1097,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,303011.77,EGP
+TRX-2025-1291,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Credit Sales - Corporate Clients,Yes,272691.37,EGP
+TRX-2025-1051,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Cash Sales - Retail Branch,Yes,243408.2,EGP
+TRX-2025-1180,2025-12-28,2025-12-28,2025-12-28,Sales Revenue,Cash Sales - Retail Branch,Yes,209942.67,EGP
+TRX-2025-1148,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,278416.81,EGP
+TRX-2025-1142,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,Cash Sales - Retail Branch,Yes,177447.02,EGP
+TRX-2025-1055,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,Cash Sales - Retail Branch,Yes,232483.68,EGP
+TRX-2025-1267,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,Service Revenue - Maintenance Contract,Yes,308551.28,EGP
+TRX-2025-1078,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,281291.52,EGP
+TRX-2025-1221,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,B2B Monthly Supply Invoice,Yes,224196.88,EGP
+TRX-2025-1246,2025-12-29,2025-12-29,2025-12-29,Sales Revenue,Service Revenue - Maintenance Contract,Yes,166445.1,EGP
+TRX-2025-1029,2025-12-30,2025-12-30,2025-12-30,Sales Revenue,Cash Sales - Retail Branch,Yes,224775.94,EGP
+TRX-2025-1134,2025-12-30,2025-12-30,2025-12-30,Sales Revenue,Credit Sales - Corporate Clients,Yes,284547.7,EGP
+TRX-2025-1032,2025-12-31,2025-12-31,2025-12-31,Sales Revenue,B2B Monthly Supply Invoice,Yes,293875.5,EGP
+TRX-2025-1213,2025-12-31,2025-12-31,2025-12-31,Sales Revenue,Cash Sales - Retail Branch,Yes,215743.0,EGP
+TRX-2025-1059,2025-12-31,2025-12-31,2025-12-31,Sales Revenue,B2B Monthly Supply Invoice,Yes,128554.14,EGP
+TRX-2025-1258,2025-12-31,2025-12-31,2025-12-31,Sales Revenue,Service Revenue - Maintenance Contract,Yes,227979.03,EGP
+TRX-2025-1179,2025-12-31,2025-12-31,2025-12-31,Sales Revenue,Credit Sales - Corporate Clients,Yes,211254.14,EGP
+TRX-2025-1296,2025-12-30,2025-12-31,2026-01-01,Sales Revenue,Service Revenue - Maintenance Contract,Yes,265566.77,EGP
+TRX-2025-1297,2025-12-31,2025-12-31,2026-01-02,Sales Revenue,Cash Sales - Retail Branch,Yes,175779.5,EGP
+TRX-2025-1298,2025-12-31,2025-12-31,2026-01-02,Sales Revenue,B2B Monthly Supply Invoice,Yes,282202.69,EGP
+TRX-2025-1301,2026-01-02,2025-12-31,2026-01-02,Sales Revenue,Premature Revenue Recognition - Jan Shipment,Yes,2400000.0,EGP
+TRX-2025-1302,2026-01-03,2025-12-31,2026-01-03,Sales Revenue,Backdated Sales Invoice Adjustment,No,3150000.0,EGP
+TRX-2025-1299,2025-12-31,2025-12-31,2026-01-03,Sales Revenue,Service Revenue - Maintenance Contract,Yes,289236.98,EGP
+TRX-2025-1300,2025-12-31,2025-12-31,2026-01-03,Sales Revenue,B2B Monthly Supply Invoice,Yes,252585.95,EGP
+TRX-2025-1303,2026-01-03,2025-12-31,2026-01-03,Sales Revenue,Cut-off Period Revenue Accrual,No,2950000.0,EGP
